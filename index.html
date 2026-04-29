@@ -1,0 +1,209 @@
+<!DOCTYPE html><html lang="es"><head>
+<meta charset="UTF-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/>
+<title>Paula Faur Estudio Jurídico — Asesoría jurídica confiable</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500&family=Inter:wght@300;400;500&family=Montserrat:wght@400;500&display=swap" rel="stylesheet"/>
+<style>
+
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:hidden}
+img{max-width:100%;display:block}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit;border:none;cursor:pointer;background:transparent;color:inherit}
+body::before{
+  content:'';position:fixed;inset:0;pointer-events:none;z-index:1;opacity:0.04;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='200' height='200'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+@keyframes fadein{from{opacity:0}to{opacity:1}}
+@keyframes widen{from{width:0}to{width:100%}}
+@keyframes slideLeft{from{opacity:0;transform:translateX(40px)}to{opacity:1;transform:translateX(0)}}
+@keyframes scaleIn{from{opacity:0;transform:scale(0.96)}to{opacity:1;transform:scale(1)}}
+.reveal{opacity:0;animation:rise .9s cubic-bezier(.2,.8,.2,1) forwards}
+.reveal.d1{animation-delay:.1s}
+.reveal.d2{animation-delay:.25s}
+.reveal.d3{animation-delay:.4s}
+.reveal.d4{animation-delay:.55s}
+.reveal.d5{animation-delay:.7s}
+.scroll-reveal{opacity:0;transform:translateY(32px);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.scroll-reveal.visible{opacity:1;transform:translateY(0)}
+
+:root{--bg:#0a0e1a;--surface:#0f1420;--text:#f8fafc;--muted:#94a3b8;--accent:#d4af37;--accent-soft:rgba(212,175,55,0.1);--border:rgba(255,255,255,0.08);--font-display:'Playfair Display',serif;--font-body:'Inter',sans-serif}
+body{font-family:var(--font-body);background:var(--bg);color:var(--text);font-size:16px;line-height:1.6}
+h1,h2,h3{font-family:var(--font-display);letter-spacing:-0.02em;line-height:1.1;font-weight:500}
+nav{position:fixed;top:0;left:0;right:0;z-index:50;padding:24px 40px;background:transparent;transition:all .3s}
+nav.scrolled{backdrop-filter:blur(20px);background:rgba(0,0,0,0.7);padding:16px 40px;border-bottom:1px solid var(--border)}
+nav .inner{display:flex;align-items:center;justify-content:space-between;max-width:1600px;margin:0 auto}
+nav .logo{font-family:var(--font-display);font-size:22px;font-weight:600;color:#fff}
+nav .cta{font-size:14px;font-weight:500;padding:10px 22px;background:var(--accent);color:#0a0a0a;border-radius:4px;transition:all .3s}
+nav .cta:hover{transform:translateY(-2px);box-shadow:0 8px 24px #d4af3750}
+@media(max-width:768px){nav{padding:18px 20px}nav.scrolled{padding:12px 20px}nav .logo{font-size:18px}}
+.hero{position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;overflow:hidden}
+.hero::before{content:'';position:absolute;inset:0;background:url('https://images.unsplash.com/photo-1521791136064-7986c2920216?w=1600&q=80&auto=format&fit=crop') center/cover no-repeat;transform:scale(1.05);animation:slowZoom 30s ease-in-out infinite alternate}
+@keyframes slowZoom{from{transform:scale(1.05)}to{transform:scale(1.15)}}
+.hero::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(0,0,0,0.4) 0%,rgba(0,0,0,0.92) 100%)}
+.hero-content{position:relative;z-index:2;max-width:1000px;padding:120px 40px 60px}
+.hero-badge{display:inline-flex;align-items:center;gap:10px;padding:8px 20px;background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);border-radius:999px;font-size:12px;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.85);margin-bottom:40px;font-weight:500;backdrop-filter:blur(10px)}
+.hero-badge::before{content:'';width:6px;height:6px;border-radius:50%;background:var(--accent);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:1;transform:scale(1)}50%{opacity:0.5;transform:scale(1.3)}}
+.hero h1{font-size:clamp(48px,7vw,104px);color:#fff;margin-bottom:32px;font-weight:400}
+.hero-desc{font-size:clamp(18px,2vw,22px);color:rgba(255,255,255,0.85);max-width:720px;margin:0 auto 48px;line-height:1.6}
+.cta-wrap{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.btn-primary{display:inline-flex;align-items:center;gap:12px;padding:18px 40px;background:var(--accent);color:#0a0a0a;font-weight:600;font-size:15px;border-radius:4px;transition:all .3s cubic-bezier(.2,.8,.2,1)}
+.btn-primary:hover{transform:translateY(-3px);box-shadow:0 20px 48px #d4af3760}
+.btn-glass{display:inline-flex;align-items:center;gap:12px;padding:17px 39px;background:rgba(255,255,255,0.1);color:#fff;font-weight:500;font-size:15px;border-radius:4px;backdrop-filter:blur(10px);border:1px solid rgba(255,255,255,0.2);transition:all .3s}
+.btn-glass:hover{background:rgba(255,255,255,0.18);transform:translateY(-2px)}
+.proof-bar{padding:32px 40px;background:rgba(0,0,0,0.4);backdrop-filter:blur(20px);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.proof-inner{display:flex;align-items:center;justify-content:center;gap:56px;flex-wrap:wrap;font-size:14px;color:var(--muted);max-width:1400px;margin:0 auto}
+.proof-big{font-family:var(--font-display);font-size:40px;font-weight:600;color:var(--text);line-height:1}
+.stars{letter-spacing:4px;color:var(--accent);font-size:18px}
+section.block{padding:160px 40px;position:relative}
+.block-inner{max-width:1400px;margin:0 auto}
+@media(max-width:768px){section.block{padding:80px 20px}}
+.about-section{text-align:center}
+.section-eyebrow{display:inline-block;font-size:12px;letter-spacing:0.3em;text-transform:uppercase;color:var(--accent);margin-bottom:24px;font-weight:600;padding:6px 14px;background:var(--accent-soft);border-radius:999px}
+.section-title{font-size:clamp(36px,5vw,64px);margin-bottom:32px;max-width:900px;margin-left:auto;margin-right:auto;font-weight:400}
+.section-body{font-size:19px;color:var(--muted);max-width:720px;margin:0 auto;line-height:1.8}
+.services-block{margin-top:120px}
+.svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:56px}
+.svc-card{position:relative;padding:48px 36px;background:var(--surface);border:1px solid var(--border);border-radius:12px;overflow:hidden;transition:all .4s cubic-bezier(.2,.8,.2,1)}
+.svc-card::before{content:'';position:absolute;top:0;left:0;right:0;height:3px;background:var(--accent);transform:scaleX(0);transform-origin:left;transition:transform .4s cubic-bezier(.2,.8,.2,1)}
+.svc-card:hover::before{transform:scaleX(1)}
+.svc-card:hover{transform:translateY(-8px);box-shadow:0 24px 56px rgba(0,0,0,0.4);border-color:var(--accent)}
+.svc-num{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;background:var(--accent-soft);color:var(--accent);font-family:var(--font-display);font-size:18px;font-weight:600;border-radius:12px;margin-bottom:28px}
+.svc-card h3{font-size:22px;margin-bottom:12px;font-weight:500}
+.svc-card p{color:var(--muted);font-size:15px;line-height:1.65}
+@media(max-width:968px){.svc-grid{grid-template-columns:1fr}}
+.diff-section{background:var(--surface);border-radius:24px;padding:100px 60px;margin:0 auto;max-width:1400px}
+.diff-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:48px;margin-top:48px}
+.diff-item{text-align:left}
+.diff-item .icon{width:56px;height:56px;background:var(--accent);color:#0a0a0a;font-family:var(--font-display);font-size:22px;font-weight:700;display:flex;align-items:center;justify-content:center;border-radius:12px;margin-bottom:24px}
+.diff-item h3{font-size:22px;margin-bottom:14px;font-weight:500}
+.diff-item p{color:var(--muted);font-size:15px;line-height:1.7}
+@media(max-width:968px){.diff-grid{grid-template-columns:1fr;gap:32px}.diff-section{padding:60px 30px;border-radius:16px}}
+.contact-block{text-align:center}
+.contact-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px;max-width:720px;margin:56px auto 48px}
+.contact-card{padding:36px 32px;background:var(--surface);border:1px solid var(--border);border-radius:12px;transition:all .3s;text-align:left}
+.contact-card:hover{border-color:var(--accent);transform:translateY(-4px);box-shadow:0 16px 40px rgba(0,0,0,0.3)}
+.contact-label{font-size:12px;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted);margin-bottom:8px;font-weight:500}
+.contact-value{font-family:var(--font-display);font-size:20px;font-weight:500}
+@media(max-width:640px){.contact-grid{grid-template-columns:1fr}}
+footer.main{padding:80px 40px 40px;border-top:1px solid var(--border);background:rgba(0,0,0,0.3)}
+footer.main .inner{display:grid;grid-template-columns:2fr 1fr 1fr;gap:48px;max-width:1400px;margin:0 auto}
+footer.main .brand{font-family:var(--font-display);font-size:28px;margin-bottom:12px;font-weight:500}
+footer.main .tag{color:var(--muted);font-size:14px;max-width:320px;line-height:1.6}
+footer.main .col h4{font-size:12px;letter-spacing:0.2em;text-transform:uppercase;color:var(--muted);margin-bottom:16px;font-weight:500}
+footer.main .col p{font-size:14px;line-height:1.7}
+@media(max-width:768px){footer.main{padding:56px 20px 32px}footer.main .inner{grid-template-columns:1fr;gap:32px}}
+</style></head><body>
+<nav id="topNav"><div class="inner"><span class="logo">Paula Faur Estudio Jurídico</span><a href="https://wa.me/5491128872582" target="_blank" rel="noopener" class="cta">Consultar ahora</a></div></nav>
+<section class="hero"><div class="hero-content">
+<div class="hero-badge reveal">Estudio profesional</div>
+<h1 class="reveal d1">Asesoría jurídica confiable</h1>
+<p class="hero-desc reveal d2">En Paula Faur Estudio Jurídico, nos especializamos en brindar asesoramiento jurídico personalizado a nuestros clientes, ayudándolos a navegar los complejos escenarios legales con claridad y confianza. Nuestro equipo, liderado por la Dra. Paula Faur, cuenta con amplia experiencia en diversas áreas del derecho, lo que nos permite ofrecer soluciones efectivas y adaptadas a las necesidades específicas de cada caso.</p>
+<div class="cta-wrap reveal d3">
+<a href="https://wa.me/5491128872582" target="_blank" rel="noopener" class="btn-primary">Consultar ahora →</a>
+<a href="tel:01128872582" class="btn-glass">Llamar ahora</a>
+</div></div>
+</section>
+<div class="proof-bar"><div class="proof-inner">
+<span class="proof-big">5.0</span><span class="stars">★★★★★</span>
+
+<span>Av. Avellaneda 3071 Piso 2, C1406 Cdad. Autónoma de Buenos Aires, Argentina</span>
+</div></div>
+<section class="block about-section scroll-reveal"><div class="block-inner">
+<span class="section-eyebrow">Nosotros</span>
+<h2 class="section-title">Asesoría jurídica confiable</h2>
+<p class="section-body">En Paula Faur Estudio Jurídico, nos especializamos en brindar asesoramiento jurídico personalizado a nuestros clientes, ayudándolos a navegar los complejos escenarios legales con claridad y confianza. Nuestro equipo, liderado por la Dra. Paula Faur, cuenta con amplia experiencia en diversas áreas del derecho, lo que nos permite ofrecer soluciones efectivas y adaptadas a las necesidades específicas de cada caso.</p>
+<div class="services-block">
+<span class="section-eyebrow">Servicios</span>
+<h2 class="section-title" style="margin-top:32px">Lo que ofrecemos</h2>
+<div class="svc-grid">
+<div class="svc-card scroll-reveal" style="transition-delay:0ms">
+<div class="svc-num">01</div>
+<h3>Asesoramiento Laboral</h3><p>Análisis y resolución de conflictos laborales, incluyendo negociación de contratos y disputas por despido</p>
+</div><div class="svc-card scroll-reveal" style="transition-delay:80ms">
+<div class="svc-num">02</div>
+<h3>Consultoría Legal Empresarial</h3><p>Evaluación y gestión de riesgos legales para empresas, incluyendo aspectos de derecho comercial y societario</p>
+</div><div class="svc-card scroll-reveal" style="transition-delay:160ms">
+<div class="svc-num">03</div>
+<h3>Planificación Sucesoral</h3><p>Asesoramiento en la planificación y ejecución de testamentos, sucesiones y donaciones, con el objetivo de proteger el patrimonio familiar</p>
+</div><div class="svc-card scroll-reveal" style="transition-delay:240ms">
+<div class="svc-num">04</div>
+<h3>Asesoramiento Inmobiliario</h3><p>Análisis y negociación de contratos de compraventa, alquiler y propiedad horizontal, garantizando la seguridad jurídica de las transacciones inmobiliarias</p>
+</div><div class="svc-card scroll-reveal" style="transition-delay:320ms">
+<div class="svc-num">05</div>
+<h3>Defensa en Juicio</h3><p>Representación y defensa de los intereses de nuestros clientes en procesos judiciales, tanto en instancia ordinaria como en instancias superiores</p>
+</div><div class="svc-card scroll-reveal" style="transition-delay:400ms">
+<div class="svc-num">06</div>
+<h3>Análisis de Contratos</h3><p>Revisión y análisis de contratos comerciales, de servicios y otros, para garantizar que se ajusten a las necesidades y protejan los intereses de nuestros clientes</p>
+</div>
+</div></div></div></section>
+<section class="block scroll-reveal"><div class="diff-section">
+<div style="text-align:center">
+<span class="section-eyebrow">Por qué elegirnos</span>
+<h2 class="section-title">Nuestro enfoque</h2>
+</div>
+<div class="diff-grid">
+<div class="diff-item scroll-reveal" style="transition-delay:0ms">
+<div class="icon">01</div>
+<h3>Experiencia</h3>
+<p>Nuestro equipo cuenta con más de una década de experiencia en el ejercicio del derecho, lo que nos permite ofrecer soluciones efectivas y prácticas</p>
+</div><div class="diff-item scroll-reveal" style="transition-delay:100ms">
+<div class="icon">02</div>
+<h3>Enfoque Personalizado</h3>
+<p>Nos tomamos el tiempo para entender las necesidades y objetivos de cada cliente, brindando asesoramiento jurídico adaptado a sus circunstancias específicas</p>
+</div><div class="diff-item scroll-reveal" style="transition-delay:200ms">
+<div class="icon">03</div>
+<h3>Comunicación Clara</h3>
+<p>Nos esforzamos por explicar conceptos jurídicos complejos de manera clara y accesible, asegurando que nuestros clientes estén informados y puedan tomar decisiones informadas</p>
+</div>
+</div></div></section>
+<section class="block contact-block scroll-reveal"><div class="block-inner">
+<span class="section-eyebrow">Contacto</span>
+<h2 class="section-title">Conversemos</h2>
+<p class="section-body">Estamos para responder tus consultas.</p>
+
+<a href="https://wa.me/5491128872582" target="_blank" rel="noopener" class="btn-primary">Escribinos por WhatsApp →</a>
+</div></section>
+<footer class="main"><div class="inner">
+<div><div class="brand">Paula Faur Estudio Jurídico</div><p class="tag">En Paula Faur Estudio Jurídico, nos especializamos en brindar asesoramiento jurídico personalizado a nuestros clientes, ayudándolos a navegar los complejos escenarios legales con claridad y confianza. Nuestro equipo, liderado por la Dra. Paula Faur, cuenta con amplia experiencia en diversas áreas del derecho, lo que nos permite ofrecer soluciones efectivas y adaptadas a las necesidades específicas de cada caso.</p></div>
+<div class="col"><h4>Contacto</h4></div>
+<div class="col"><h4>Rubro</h4><p>Asesor</p></div>
+</div></footer>
+<div class="eterlab-credit">
+  <div class="eterlab-credit-inner">
+    <p>©2026 | diseñado y desarrollado por <a href="https://eterlab.co/" target="_blank" rel="noreferrer">eterlab.</a></p>
+  </div>
+</div>
+<style>
+.eterlab-credit{background:#212121}
+.eterlab-credit-inner{max-width:1536px;margin:0 auto;padding:8px 16px}
+.eterlab-credit p{text-align:center;font-size:12px;color:rgba(255,255,255,0.8);font-family:'Montserrat',sans-serif;font-weight:400;margin:0;letter-spacing:0.01em}
+.eterlab-credit a{font-style:italic;color:rgba(255,255,255,0.9);transition:color .2s;text-decoration:none;font-weight:500}
+.eterlab-credit a:hover{color:#fff}
+</style><a href="https://wa.me/5491128872582" target="_blank" rel="noopener" class="wa-float" aria-label="WhatsApp">
+<svg viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+<style>
+.wa-float{position:fixed;bottom:24px;right:24px;z-index:99;width:56px;height:56px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 12px 32px rgba(37,211,102,0.35);transition:all .3s cubic-bezier(.2,.8,.2,1)}
+.wa-float:hover{transform:scale(1.08) rotate(-5deg);box-shadow:0 20px 40px rgba(37,211,102,0.45)}
+.wa-float svg{width:28px;height:28px;fill:#fff}
+</style><script>
+(function(){
+  if (!('IntersectionObserver' in window)) {
+    document.querySelectorAll('.scroll-reveal').forEach(el => el.classList.add('visible'));
+    return;
+  }
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); }
+    });
+  }, { threshold: 0.12, rootMargin: '0px 0px -40px 0px' });
+  document.querySelectorAll('.scroll-reveal').forEach(el => io.observe(el));
+})();
+</script>
+<script>window.addEventListener('scroll',()=>{const n=document.getElementById('topNav');if(n)n.classList.toggle('scrolled',window.scrollY>40)});</script>
+</body></html>
