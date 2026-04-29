@@ -1,2 +1,7 @@
-# demo-paula-faur-estudio-juridico
-Demo web para Paula Faur Estudio Jurídico — diseñada por eterlab.
+# Paula Faur Estudio Jurídico
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
